@@ -1,15 +1,15 @@
 [
   {
     "present": [["#extranightdeaths"]],
-    "note": "This script can have multiple night deaths."
+    "note": "This script can have multiple night deaths caused by $present."
   },
   {
     "present": [["#failedexecutions"]],
-    "note": "This script can have failed executions."
+    "note": "This script can have failed executions caused by $present."
   },
   {
     "present": [["#winloss"]],
-    "note": "This script has alternate win/loss conditions."
+    "note": "This script has alternate win/loss conditions caused by $present."
   },
   {
     "present": [["#experiencedst"]],
@@ -74,7 +74,7 @@
   },
   {
     "missing": [["#droison"]],
-    "error": "No sources of droison"
+    "error": "No sources of droison."
   },
   {
     "missing": [["#outsidercount"]],
@@ -100,7 +100,7 @@
       "characters": [".minion"],
       "lt": 5
     },
-    "warning": "Scripts with Lil' Monsta or Lord of Typhon are recommended to have at least 5 Minions, for base 3 Minion games"
+    "warning": "Scripts with Lil' Monsta or Lord of Typhon are recommended to have at least 5 Minions, for base 3 Minion games."
   },
   {
 	"count": {
@@ -137,7 +137,7 @@
       "gt": 1
     },
 	"missing": ["spirit_of_ivory", "spiritofivory"],
-    "warning": "More than one character that can bring/become an extra Evil."
+    "warning": "$count can all bring/become an extra Evil."
   },
   {
     "count": {
@@ -145,28 +145,28 @@
       "eq": 1
     },
     "missing": [["#coversextranightdeaths"]],
-    "warning": "Only one character that causes extra night deaths."
+    "warning": "Only $count causes extra night deaths."
   },
   {
     "count": {
       "characters": ["#failedexecutions"],
       "eq": 1
     },
-    "warning": "Only one character that causes failed executions."
+    "warning": "Only $count causes failed executions."
   },
   {
     "count": {
       "characters": ["#resurrection"],
       "eq": 1
     },
-    "warning": "Only one character that causes resurrection."
+    "warning": "Only $count causes resurrection."
   },
   {
     "count": {
       "characters": ["#protection", "#nonightdeaths"],
       "eq": 1
     },
-    "warning": "Only one character that explains no night deaths. (protection or lack of killing)"
+    "warning": "Only $count explains no night deaths. (protection or lack of killing)"
   },
   {
     "present": [["#extranightdeaths"]],
@@ -245,7 +245,7 @@
 		"scarletwoman"
       ]
     ],
-    "warning": "Bad/Powerful Minions choices for the Alchemist."
+    "warning": "$present gives Alchemist Bad/Powerful Minion choices."
   },
   {
     "present": [["king"]],
@@ -262,7 +262,7 @@
   },
   {
     "present": [["leviathan", "pukka"], ["heretic"]],
-    "warning": "The Leviathan and Pukka cannot kill themselves in case of a Heretic."
+    "warning": "The $present cannot kill themselves in case of a Heretic."
   },
   {
     "present": [["storm_catcher", "stormcatcher"], ["#musthide", "magician"]],
@@ -284,7 +284,7 @@
   },
   {
     "present": [["#musthide"], ["evil_twin", "eviltwin"]],
-    "warning": "Certain characters cannot be the Good Twin."
+    "warning": "$present cannot be the Good Twin."
   },
   {
     "present": [["psychopath", "vizier"], ["town_crier", "towncrier"]],
@@ -304,7 +304,7 @@
   },
   {
 	"present": [["minstrel"], ["#ondeathminions"]],
-	"warning": "The Minstrel has bad interactions with one or more Minions."
+	"warning": "$present have bad interactions."
   },
   {
 	"present": [["damsel"], ["huntsman"], ["marionette"]],
@@ -312,7 +312,7 @@
   },
   {
 	"present": [["king"], ["choirboy"], ["marionette"]],
-	"warning": "The Marionette cannot be the King added by the Choirboy"
+	"warning": "The Marionette cannot be the King added by the Choirboy."
   },
   {
 	"present": [["legion"], ["al-hadikhia", "alhadikhia", "riot", "leviathan"]],
